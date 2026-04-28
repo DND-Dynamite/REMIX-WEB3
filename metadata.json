@@ -1,0 +1,6 @@
+{
+  "name": "Web3 Simple Storage",
+  "description": "A decentralized application to store and retrieve a favorite number on the Ethereum blockchain using ethers.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
